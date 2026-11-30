@@ -69,28 +69,44 @@ header p:first-of-type {
 }
 
 .icon-2 {
-    left: 990px;
+    left: 950px;
     top: 140px;
 }
 
 .icon-3 {
-    left: 950px;
-    top: 520px;
+    left: 1020px;
+    top: 450px;
 }
 
 .icon-4 {
-    left: 600px;
-    top: 590px;
+    left: 720px;
+    top: 600px;
 }
 
 .icon-5 {
-    left: 450px;
-    top: 300px;
+    left: 430px;
+    top: 400px;
 }
 
 .icon-6 {
-    left: 600px;
-    top: 0px;
+    left: 460px;
+    top: 40px;
+}
+
+.icon-7 {
+    left: 750px;
+    top: -200px;
+}
+
+.icon-8 {
+    left: 1150px;
+    top: -150px;
+}
+
+.icon-9 {
+    left: 1400px;
+    top: 200px;
+    filter: saturate(30%);
 }
 
 /*Page_1*/
@@ -637,19 +653,309 @@ body.page_4 {
 }
 
 /*Page_5*/
-body.page_::before {
-    display: none;
+body.page_5::before {
+    background: url("assets/food.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.4;
+    filter: blur(7px) grayscale(60%);
 }
 
 body.page_5 {
-    background-color: #ffffff;
+    background-color: #1d132a;
+    color: #ddc1ec;
+    font-family: 'Metal';
+}
+
+.page_5 h1 {
+    text-align: center;
+    font-size: 70px;
+}
+
+.page_5 .food {
+    position: relative;
+}
+
+.page_5 .food img {
+    display: block;
+    width: 40%;
+    height: auto;
+    margin-left: 50px;
+    border-radius: 100px;
+    filter: drop-shadow(8px 8px 10px rgb(83, 1, 1)) saturate(50%);
+}
+
+.page_5 .first-paragraph {
+    color: #f8f6fb;
+    font-size: 25px;
+    position: absolute;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+    left: 150px;
+    right: auto;
+    width: 25%;
+    top: 100px;
+    font-weight: bold;
+}
+
+.page_5 .second-paragraph {
+    color: #fefeff;
+    font-size: 35px;
+    position: absolute;
+    text-align: center;
+    right: 150px;
+    width: 40%;
+    top: 100px;
+    margin: 0;
+}
+
+.page_5 .next-page {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background-color: #312b50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
 }
 
 /*Page_6*/
 body.page_6::before {
-    display: none;
+    background: url("assets/gym.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.8;
 }
 
 body.page_6 {
-    background-color: #ffffff;
+    background-color: #1b0239;
+    color: #efebf1;
+    font-family: 'Metal';
+}
+
+.page_6 h1 {
+    text-align: center;
+    font-size: 70px;
+}
+
+.page_6 img {
+    display: block;
+    width: 90vw;
+    height: 500px;
+    margin-left: 70px;
+    filter: invert(0.8);
+    opacity: 0.6;
+    margin-top: 100px;
+    object-fit: fill;
+}
+
+.page_6 main p {
+    color: #fdfcff;
+    font-size: 25px;
+    position: absolute;
+    text-align: center;
+    left: 0;
+    margin: 0 auto;
+    right: 0;
+    z-index: 1;
+    width: 60%;
+    top: 440px;
+}
+
+.page_6 .next-page {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background-color: #312b50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/*Page_7*/
+body.page_7::before {
+    background: url("assets/routine.jpeg");
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    mask-image: radial-gradient(circle, rgb(23, 4, 56) 60%, transparent 100%);
+}
+
+body.page_7 {
+    background-color: #0a0015;
+    color: #efebf1;
+    font-family: 'Metal';
+}
+
+.page_7 h1 {
+    text-align: center;
+    font-size: 75px;
+}
+
+.page_7 .first-paragraph {
+    color: #fdfcff;
+    font-size: 25px;
+    position: absolute;
+    text-align: center;
+    left: 0;
+    margin: 0 auto;
+    right: 0;
+    z-index: 1;
+    width: 60%;
+    top: 250px;
+}
+
+.page_7 img {
+    display: block;
+    width: 50%;
+    height: auto;
+    margin-left: 400px;
+    opacity: 0.6;
+    margin-top: 200px;
+    object-fit: fill;
+    opacity: 0.6;
+    filter: invert(5);
+}
+
+.page_7 .second-paragraph {
+    color: #fdfcff;
+    font-size: 27px;
+    position: absolute;
+    text-align: left;
+    left: -100px;
+    margin: 0 auto;
+    right: 0;
+    z-index: 1;
+    width: 40%;
+    top: 450px;
+}
+
+.page_7 .next-page {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background-color: #312b50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/*Page_8*/
+body.page_8::before {
+    background: url("assets/connections.jpeg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    height: auto;
+}
+
+body.page_8 {
+    color: #efebf1;
+    font-family: 'Metal';
+}
+
+.page_8 h1 {
+    text-align: center;
+    font-size: 75px;
+}
+
+.page_8 .first p {
+    color: #fdfcff;
+    font-size: 35px;
+    position: absolute;
+    text-align: left;
+    left: 100px;
+    margin: 0 auto;
+    right: 0;
+    z-index: 1;
+    width: 60%;
+    top: 500px;
+}
+
+.page_8 .first img {
+    display: block;
+    width: 50vw;
+    height: 800px;
+    object-fit: fill;
+    margin-left: -200px;
+    opacity: 0.8;
+    margin-top: 50px;
+    opacity: 0.9;
+    border-radius: 200px;
+    mask-image: radial-gradient(circle, rgb(141, 92, 225) 30%, transparent 70%);
+}
+
+.page_8 .second img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin-left: 500px;
+    margin-top: -1300px;
+    mask-image: radial-gradient(circle, rgb(141, 92, 225) 20%, transparent 50%);
+    border-radius: 200px;
+}
+
+.page_8 .next-page {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background-color: #312b50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/*Page_9*/
+body.page_9::before {
+    background: url("assets/therapy.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    height: auto;
+    mask-image: radial-gradient(circle, rgb(141, 92, 225) 90%, transparent 100%);
+}
+
+body.page_9 {
+    color: #efebf1;
+    font-family: 'Metal';
+}
+
+.page_9 h1 {
+    text-align: center;
+    font-size: 75px;
+}
+
+.page_9 .first p {
+    color: #fdfcff;
+    font-size: 45px;
+    position: absolute;
+    text-align: center;
+    left: 70px;
+    margin: 0 auto;
+    right: 0;
+    z-index: 1;
+    width: 60%;
+    top: 300px;
+}
+
+.page_9 .first img {
+    display: block;
+    width: 80vw;
+    height: 800px;
+    object-fit: fill;
+    margin-left: 200px;
+    opacity: 0.3;
+    margin-top: -100px;
+    filter: saturate(20);
+    mask-image: radial-gradient(circle, rgb(91, 9, 233) 10%, transparent 60%);
 }
