@@ -2,7 +2,7 @@
 
 body {
     isolation: isolate;
-    background-color: #312b50;
+    background-color: #17161d;
     color: #b098eb;
     font-family: 'Alkatra';
 }
@@ -18,7 +18,7 @@ body::before {
     left: 0;
     right: 0;
     z-index: -1;
-    opacity: 0.4;
+    opacity: 0.5;
     filter: blur(2px);
 }
 
@@ -30,23 +30,35 @@ h1 {
     padding: 15px;
     font-size: 60px;
     margin-bottom: 20px;
+    font-family: 'Delius Unicase';
+    color: #ffffff;
 }
 
-header p {
+.first-paragraph {
     max-width: 1700px;
     margin: 10px auto;
-    font-size: 23px;
+    font-size: 27px;
+    text-align: left;
+    margin-top: 20px;
+    color: #fdfdfd;
+    line-height: 2;
 }
 
-header p:first-of-type {
-    margin-bottom: 40px;
+.second-paragraph {
+    max-width: 40%;
+    margin: 10px auto;
+    font-size: 22px;
+    text-align: left;
+    margin-top: 100px;
+    color: #fdfdfd;
+    margin-left: 40px;
 }
 
 /*Images*/
 .icons-web {
     position: relative;
     width: 100%;
-    height: 400px;
+    height: 100px;
 }
 
 .icon {
@@ -59,8 +71,23 @@ header p:first-of-type {
     object-fit: cover;
     border-radius: 50%;
     border: 3px rgba(0, 0, 0, 1);
-    box-shadow: 0 8px 24px 8px rgba(0, 0, 0, 1);
+    box-shadow: 0 16px 40px 16px rgba(0, 0, 0, 1);
+    transition: transform 0.2s;
+}
 
+.icon img:hover {
+    transform: scale(1.5);
+}
+
+.image-2 img {
+    display: block;
+    width: 40%;
+    height: auto;
+    margin-left: -100px;
+    margin-top: -800px;
+    opacity: 0.3;
+    filter: contrast(10);
+    mask-image: radial-gradient(rgb(32, 32, 45) 30%, transparent 70%);
 }
 
 .icon-1 {
@@ -109,18 +136,168 @@ header p:first-of-type {
     filter: saturate(30%);
 }
 
+.image-1 {
+    display: grid;
+    width: 20%;
+    margin: -450px 0 0 1400px;
+    border-radius: 100px;
+    filter: saturate(0.7);
+}
+
+.image-1 img {
+    width: 100%;
+    margin: 0;
+}
+
+.image-1 img,
+.image-1 .signup-open {
+    grid-area: 1 / 1;
+}
+
+.image-1 .signup-open {
+    place-self: center;
+    width: auto;
+    padding: 22px 44px;
+    background: rgb(255, 255, 255);
+    border: 0;
+    z-index: 1;
+    font-size: 28px;
+    color: black;
+    font-family: 'Acme';
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Full-width input fields */
+input[type=text],
+input[type=password] {
+    width: 100%;
+    padding: 7px;
+    margin: 15px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background: #f1f1f1;
+}
+
+/* Add a background color when the inputs get focus */
+input[type=text]:focus,
+input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+    padding: 8px;
+    margin: 4px 0 10px;
+}
+
+/* Set a style for all buttons */
+button {
+    background-color: #310357;
+    color: white;
+    padding: 12px 2px;
+    margin: 2px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    width: 15%;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+/* Extra styles for the cancel button */
+.cancelbtn {
+    padding: 14px 20px;
+    background-color: #f44336;
+}
+
+/* Float cancel and signup buttons and add an equal width */
+.cancelbtn,
+.signupbtn {
+    float: left;
+    width: 50%;
+}
+
+/* Add padding to container elements */
+.container {
+    padding: 16px;
+}
+
+/* The Modal (background) */
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1000;
+    top: 40%;
+    left: 50%;
+    /* Sit on top */
+    width: 450px;
+    max-width: 90%;
+    /* Full width */
+    height: auto;
+    /* Full height */
+    /* Enable scroll if needed */
+    background: transparent;
+    padding-top: 40px;
+    transform: (-50%, -50%);
+}
+
+/* Modal Content/Box */
+.modal-content {
+    color: #1a032f;
+    margin: 0;
+    /* 5% from the top, 15% from the bottom and centered */
+    width: 100%;
+    padding: 12px;
+    background-color: #bbb;
+    /* Could be more or less, depending on screen size */
+}
+
+/* Style the horizontal ruler */
+hr {
+    border: 1px solid #f1f1f1;
+    margin-bottom: 25px;
+}
+
+/* The Close Button (x) */
+.close {
+    position: absolute;
+    right: 35px;
+    top: 45px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #f1f1f1;
+}
+
+.close:hover,
+.close:focus {
+    color: #823732;
+    cursor: pointer;
+}
+
+/* Clear floats */
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
 /*Page_1*/
 body.page_1::before {
     background: url("assets/meditation.jpeg");
     background-size: cover;
     background-position: center;
-    opacity: 0.8;
+    opacity: 0.6;
     filter: blur(5px);
 }
 
 body.page_1 {
     background-color: #ccb4ea;
-    color: #0f0c21;
+    color: #07021f;
     font-family: 'Metal';
 }
 
@@ -142,12 +319,14 @@ body.page_1 {
     font-size: 30px;
     margin: 0;
     padding: 24px 28px;
+    color: #11021d;
     line-height: 1.2;
 }
 
 .page_1 h2 {
+    color: #fefeff;
     text-align: center;
-    font-size: 30px;
+    font-size: 38px;
     padding: 15px;
 }
 
@@ -167,6 +346,9 @@ body.page_1 {
 
 .page_1 .second-paragraph,
 .page_1 .third-paragraph {
+    max-width: none;
+    width: 100%;
+    color: #07021f;
     text-align: center;
     font-size: 25px;
     line-height: 1.5;
@@ -189,13 +371,74 @@ body.page_1 {
     object-fit: contain;
 }
 
+.page_1 .checkin-open {
+    display: block;
+    width: auto;
+    margin: 25px auto;
+    padding: 12px 24px;
+    background: rgb(255, 255, 255);
+    color: rgb(5, 0, 0);
+    border: 0;
+    font-size: 20px;
+}
+
+.page_1 .checkin-card h2 {
+    color: #07021f;
+    text-align: center;
+    font-size: 24px;
+    padding: 0;
+    margin: 0 0 12px;
+}
+
+.page_1 .checkin-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    place-items: center;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.page_1 .checkin-card {
+    position: relative;
+    width: 520px;
+    max-width: 90vw;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 20px;
+    background: white;
+    color: #07021f;
+    border-radius: 10px;
+}
+
+.page_1 .checkin-card label {
+    display: block;
+}
+
+.page_1 .checkin-card input,
+.page_1 .checkin-card textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 12px;
+}
+
+.page_1 .checkin-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: auto;
+    padding: 4px 10px;
+}
+
 .page_1 .next-page {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -307,9 +550,10 @@ body.page_2 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -476,9 +720,10 @@ body.page_3 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -645,9 +890,10 @@ body.page_4 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -715,9 +961,10 @@ body.page_5 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -770,9 +1017,10 @@ body.page_6 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -840,9 +1088,10 @@ body.page_7 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }
@@ -907,9 +1156,10 @@ body.page_8 {
     display: block;
     width: fit-content;
     margin: 30px auto;
-    padding: 12px 24px;
+    padding: 8px 30px;
     background-color: #312b50;
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     text-decoration: none;
     border-radius: 8px;
 }

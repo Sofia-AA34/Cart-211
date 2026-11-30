@@ -5,63 +5,115 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href='https://fonts.googleapis.com/css?family=Alkatra' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Delius Unicase' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Acme' rel='stylesheet'>
     <link rel="stylesheet" href="default.css">
     <title>Mental Health Matters</title>
 </head>
 
 <body>
     <header>
-        <h1> Mental Health Matters - You Matter </h1>
-        <p>Mental health challenges vary from one person to another, as factors like emotional skills, substance use and
+        <h1> Mental Health Matters <br>
+            You Matter </h1>
+    </header>
+    <main>
+        <p class="first-paragraph">
+            Mental health challenges vary from one person to another, as factors like emotional skills, substance use
+            and
             genetics
             can make you more susceptible to psychological problems. It is the state of your overall mental being, and
             because it is
             interdependent with physical health, it can affect how you maintain your relationships, handle social
             situations,
-            perform at school or work, participate in typical daily activities, learn at a level expected for your age
+            perform at school or work, participate in typical daily activities, <br>learn at a level expected for
+            your
+            age
             and
-            intelligence, handle change and cope with stressful situations.</p>
-        <p>If you are going through a tough time, you can begin your healing journey right here, right now. Select the
+            intelligence, <br>handle change and cope with stressful situations.
+        </p>
+        <p class="second-paragraph">
+            If you are going through a tough time, you can begin your healing journey right here, right now. <br> Select
+            the
             circle of
-            your choice, and remember you're always in control of your life.</p>
-    </header>
+            your choice, and remember you're always in control of your life.
+        </p>
+        <div class="icons-web">
+            <a href="page1.html" class="icon icon-1">
+                <img src="assets/icon_1.png" alt="Icon.1">
+            </a>
 
-    <div class="icons-web">
-        <a href="page1.html" class="icon icon-1">
-            <img src="assets/icon_1.png" alt="Icon.1">
-        </a>
+            <a href="page1.html" class="icon icon-2">
+                <img src="assets/icon_2.jpeg" alt="Icon.2">
+            </a>
 
-        <a href="page1.html" class="icon icon-2">
-            <img src="assets/icon_2.jpeg" alt="Icon.2">
-        </a>
+            <a href="page1.html" class="icon icon-3">
+                <img src="assets/icon_3.jpeg" alt="Icon.3">
+            </a>
 
-        <a href="page1.html" class="icon icon-3">
-            <img src="assets/icon_3.jpeg" alt="Icon.3">
-        </a>
+            <a href="page1.html" class="icon icon-4">
+                <img src="assets/icon_4.jpeg" alt="Icon.4">
+            </a>
 
-        <a href="page1.html" class="icon icon-4">
-            <img src="assets/icon_4.jpeg" alt="Icon.4">
-        </a>
+            <a href="page1.html" class="icon icon-5">
+                <img src="assets/icon_5.jpeg" alt="Icon.5">
+            </a>
 
-        <a href="page1.html" class="icon icon-5">
-            <img src="assets/icon_5.jpeg" alt="Icon.5">
-        </a>
+            <a href="page1.html" class="icon icon-6">
+                <img src="assets/icon_6.jpeg" alt="Icon.6">
+            </a>
 
-        <a href="page1.html" class="icon icon-6">
-            <img src="assets/icon_6.jpeg" alt="Icon.6">
-        </a>
+            <a href="page1.html" class="icon icon-7">
+                <img src="assets/icon_7.jpeg" alt="Icon.7">
+            </a>
+            <a href="page1.html" class="icon icon-8">
+                <img src="assets/icon_8.jpeg" alt="Icon.8">
+            </a>
+            <a href="page1.html" class="icon icon-9">
+                <img src="assets/icon_9.jpeg" alt="Icon.9">
+            </a>
+        </div>
+        <div class="image-1">
+            <img src="assets/flower.jpeg" alt="flower.1">
+            <button class="signup-open" type="button"
+                onclick="document.getElementById('id01').style.display='block'">Sign Up
+            </button>
+        </div>
+        <div class="image-2">
+            <img src="assets/free.jpeg" alt="flower.1">
+        </div>
+        <div class="signup">
+            <div id="id01" class="modal" style="display:none">
+                <span onclick="document.getElementById('id01').style.display='none'" class="close"
+                    title="Close Modal">&times;</span>
+                <form class="modal-content">
+                    <p>Please fill in this form to create an account.</p>
+                    <hr>
 
-        <a href="page1.html" class="icon icon-7">
-            <img src="assets/icon_7.jpeg" alt="Icon.7">
-        </a>
-        <a href="page1.html" class="icon icon-8">
-            <img src="assets/icon_8.jpeg" alt="Icon.8">
-        </a>
-        <a href="page1.html" class="icon icon-9">
-            <img src="assets/icon_9.jpeg" alt="Icon.9">
-        </a>
+                    <label for="email"><b>Email</b></label>
+                    <input type="text" placeholder="Enter Email" name="email" required>
 
-    </div>
+                    <label for="psw"><b>Password</b></label>
+                    <input type="password" placeholder="Enter Password" name="psw" required>
+
+                    <label for="psw-repeat"><b>Repeat Password</b></label>
+                    <input type="password" placeholder="Repeat Password" name="psw-repeat" required>
+
+                    <label>
+                        <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px">
+                        Remember me
+                    </label>
+
+                    <p>By creating an account you agree to our <a href="#" style="color:dodgerblue">Terms &
+                            Privacy</a>.</p>
+
+                    <div class="clearfix">
+                        <button type="button" class="cancelbtn">Cancel</button>
+                        <button type="submit" class="signupbtn">Sign Up</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
 
 </body>
 

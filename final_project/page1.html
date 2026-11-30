@@ -25,6 +25,10 @@
         </p>
 
         <h2>Meditation techniques you can try</h2>
+        <button class="checkin-open" type="button"
+            onclick="document.getElementById('checkin-modal').style.display='grid'">
+            Register
+        </button>
         <div class="techniques">
             <div class="technique">
                 <h3>4 - 7 - 8</h3>
@@ -48,7 +52,40 @@
                 <img src="assets/box_breathing.png" alt="breathing technique: box breathing">
             </div>
         </div>
-        <a class="next-page" href="page2.html"></a>
+
+
+        <div class="checkin-modal" id="checkin-modal">
+            <form class="checkin-card">
+                <button class="checkin-close" type="button"
+                    onclick="document.getElementById('checkin-modal').style.display='none'">
+                    &times;
+                </button>
+
+                <h2>Register</h2>
+
+                <label for="first-name">First name</label>
+                <input id="first-name" type="text">
+
+                <label for="last-name">Last name</label>
+                <input id="last-name" type="text">
+
+                <label for="feeling">How are you feeling today?</label>
+                <textarea id="feeling"></textarea>
+
+                <label for="age">Age</label>
+                <input id="age" type="number">
+
+                <label for="bothering">What has been bothering you?</label>
+                <textarea id="bothering"></textarea>
+
+                <label for="help">How can we help?</label>
+                <textarea id="help"></textarea>
+
+                <button type="button"
+                    onclick="document.getElementById('checkin-modal').style.display='none'">Submit</button>
+            </form>
+        </div>
+        <a class="next-page" href="page2.html">Next</a>
     </main>
 
 </body>
