@@ -454,7 +454,7 @@ body.page_2::before {
 body.page_2 {
     background-color: #e4dced;
     color: #180a67;
-    font-family: 'Metal';
+    font-family: 'Sniglet';
 }
 
 .page_2 main {
@@ -468,6 +468,8 @@ body.page_2 {
     padding: 15px;
     margin-bottom: 10px;
     margin-top: 0;
+    font-family: 'Sniglet';
+    color: black;
 }
 
 .page_2 .walking {
@@ -510,14 +512,17 @@ body.page_2 {
     box-sizing: border-box;
     font-size: 35px;
     line-height: 1.2;
+    color: #382746;
 }
 
 .page_2 h2 {
     text-align: left;
     font-size: 30px;
-    padding: 15px;
+    padding: 0;
     position: relative;
     top: 70px;
+    color: #000000;
+    margin-bottom: 50px;
 }
 
 .page_2 .second-paragraph {
@@ -526,6 +531,7 @@ body.page_2 {
     font-size: 25px;
     line-height: 1.5;
     margin: 0 0 10px;
+    color: #1b0c27;
 }
 
 .page_2 .playlists {
@@ -546,6 +552,57 @@ body.page_2 {
     object-fit: cover;
 }
 
+.page_2 .music img:hover {
+    animation: shake 0.5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes shake {
+    0% {
+        transform: translate(1px, 1px) rotate(0deg);
+    }
+
+    10% {
+        transform: translate(-1px, -2px) rotate(-1deg);
+    }
+
+    20% {
+        transform: translate(-3px, 0px) rotate(1deg);
+    }
+
+    30% {
+        transform: translate(3px, 2px) rotate(0deg);
+    }
+
+    40% {
+        transform: translate(1px, -1px) rotate(1deg);
+    }
+
+    50% {
+        transform: translate(-1px, 2px) rotate(-1deg);
+    }
+
+    60% {
+        transform: translate(-3px, 1px) rotate(0deg);
+    }
+
+    70% {
+        transform: translate(3px, 1px) rotate(-1deg);
+    }
+
+    80% {
+        transform: translate(-1px, -1px) rotate(1deg);
+    }
+
+    90% {
+        transform: translate(1px, 2px) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(1px, -2px) rotate(-1deg);
+    }
+}
+
 .page_2 .next-page {
     display: block;
     width: fit-content;
@@ -560,32 +617,38 @@ body.page_2 {
 
 /*Page_3*/
 body.page_3::before {
-    position: absolute;
-    top: 0;
-    bottom: auto;
-    height: 120vh;
-    background-size: 80 vh 120 vh;
-    background: url("assets/notebook.jpeg");
+    background: url("assets/journal.bg.jpeg");
     background-repeat: no-repeat;
-    background-position: left top;
-    opacity: 0.8;
-    filter: none;
-    margin-left: 100px;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
 }
 
 body.page_3 {
     position: relative;
     min-height: 120vh;
-    background-color: #dabef1;
+    background-color: #453254;
     color: #200729;
-    font-family: 'Metal';
+    font-family: 'Sniglet';
 }
 
 .page_3 h1 {
     text-align: left;
-    margin-left: 350px;
+    margin-left: 250px;
     font-size: 65px;
-    transform: translateY(40px);
+    transform: translateY(80px);
+    color: black;
+}
+
+.page_3 main>img {
+    display: block;
+    width: 40%;
+    height: 1050px;
+    opacity: 1;
+    margin-left: 50px;
+    object-fit: cover;
+    object-position: top;
+    margin-top: -100px;
 }
 
 .page_3 .first-paragraph {
@@ -593,22 +656,34 @@ body.page_3 {
     position: relative;
     z-index: 1;
     max-width: 500px;
-    margin-top: 70px;
-    margin-left: 225px;
+    margin-top: -880px;
+    margin-left: 160px;
     margin-right: auto;
     text-align: center;
+    color: black;
 }
 
 .page_3 .Journal-Kinds {
-    width: 95%;
+    width: 55%;
     position: absolute;
-    right: -150px;
-    bottom: 300px;
+    right: -20px;
+    top: 850px;
     max-width: 1000px;
-    text-align: left;
-    font-size: 32px;
+    text-align: center;
+    font-size: 22px;
     line-height: 2;
     margin: 0;
+    color: white;
+}
+
+.page_3 .image_1 img {
+    position: relative;
+    width: 20%;
+    border: 5px solid #cdc4c4;
+    transform: rotate(90deg);
+    filter: saturate(0.8);
+    margin-left: 225px;
+    margin-top: -85px;
 }
 
 * {
@@ -617,11 +692,11 @@ body.page_3 {
 
 /* Slideshow container */
 .page_3 .slideshow-container {
-    width: 30%;
+    width: 45%;
     max-width: 500px;
     position: relative;
     margin: 0 200px 0 auto;
-    top: -600px;
+    top: -1100px;
 }
 
 /* Hide the images by default */
