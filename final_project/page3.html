@@ -32,6 +32,22 @@
         <div class="image image_1">
             <img src="assets/eye.flower.jpeg" alt="xxx">
         </div>
+
+        <div class="chat-section">
+            <button type="button" class="open-button" onclick="openForm()">Chat</button>
+
+            <div class="form-popup" id="myForm">
+                <form class="form-container" onsubmit="sendMessage(event)">
+                    <h2>Chat with us!!!</h2>
+
+                    <label for="msg"><b>We can talk about anything and everything. Let's be friends, dear
+                            :)</b></label>
+                    <textarea placeholder="Type message.." name="msg" required></textarea>
+
+                    <button type="submit" class="btn">Send</button>
+                </form>
+            </div>
+        </div>
         <div class="slideshow-container">
             <div class="mySlides fade">
                 <div class="numbertext">1 / 5</div>
@@ -107,7 +123,26 @@
             slides[slideIndex - 1].style.display = "block";
             dots[slideIndex - 1].className += " active";
         }
+        function openForm() {
+            document.getElementById("myForm").style.display = "block";
+        }
 
+        function closeForm() {
+            document.getElementById("myForm").style.display = "none";
+        }
+
+        document.addEventListener("click", function (event) {
+            const chatSection = document.querySelector(".chat-section");
+
+            if (!chatSection.contains(event.target)) {
+                closeForm();
+            }
+        });
+
+        function sendMessage(event) {
+            event.preventDefault();
+            alert("Message sent");
+        }
     </script>
 </body>
 

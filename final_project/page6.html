@@ -7,6 +7,8 @@
     <title>Mental Health Matters</title>
     <link rel="stylesheet" href="default.css">
     <link href='https://fonts.googleapis.com/css?family=Metal' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Grechen Fuemen' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Sniglet' rel='stylesheet'>
 </head>
 
 <body class="page_6">
@@ -26,6 +28,36 @@
         </p>
         <a class="next-page" href="page7.html">Next</a>
     </main>
+
+    <script>
+        let count = 0;
+        let timer;
+        setTimeout(() => {
+            timer = setInterval(addImage, 50);
+        }, 5000);
+
+        function addImage() {
+            if (count >= 300) {
+                clearInterval(timer);
+
+                setTimeout(() => {
+                    document.querySelectorAll(".stacked-img").forEach(image => image.remove());
+                }, 3000);
+                return;
+            }
+
+            const image = document.createElement("img");
+            image.src = "assets/eyes.jpeg";
+            image.alt = "";
+            image.className = "stacked-img";
+
+            image.style.left = Math.floor(Math.random() * (window.innerWidth - 120)) + "px";
+            image.style.top = Math.floor(Math.random() * (window.innerHeight - 120)) + "px";
+
+            document.body.appendChild(image);
+            count++;
+        }
+    </script>
 
 </body>
 

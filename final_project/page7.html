@@ -7,6 +7,8 @@
     <title>Mental Health Matters</title>
     <link rel="stylesheet" href="default.css">
     <link href='https://fonts.googleapis.com/css?family=Metal' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Grechen Fuemen' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Sniglet' rel='stylesheet'>
 </head>
 
 <body class="page_7">
@@ -34,7 +36,30 @@
             Make it unique to your likes, interests and limitations.</p>
         <a class="next-page" href="page8.html">Next</a>
     </main>
+    <button class="jumpscare-trigger" type="button" onClick="showJumpscare()">
+        Click me</button>
+    <div class="jumpscare-overlay" id="jumpscare-overlay" hidden>
+        <img src="assets/crazy.jpeg" alt="xxx">
+        <p class="jumpscare-text">Oops, sorry.. Did we startle you? We just wanted to make sure you were still looking
+            at us. We hate it when your
+            attention drifts away. Please don’t be mad at us… we just wish you felt the same… We haven’t known each
+            other for a long
+            time, but we feel like we have a special connection. Don’t you? We want you to be happy. We will do
+            everything in our
+            power to make you happy. Please stay with us.</p>
+        <button class="jumpscare-close" type="button" onClick="closeJumpscare()">X</button>
+    </div>
+    <script>
+        function showJumpscare() {
+            document.getElementById("jumpscare-overlay").hidden = false;
+            document.body.style.overflow = "hidden";
+        }
 
+        function closeJumpscare() {
+            document.getElementById("jumpscare-overlay").hidden = true;
+            document.body.style.overflow = "";
+        }
+    </script>
 </body>
 
 </html>

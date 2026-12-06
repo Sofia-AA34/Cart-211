@@ -7,9 +7,16 @@
     <title>Mental Health Matters</title>
     <link rel="stylesheet" href="default.css">
     <link href='https://fonts.googleapis.com/css?family=Metal' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Sniglet' rel='stylesheet'>
 </head>
 
 <body class="page_8">
+    <video id="video" autoplay playinline muted></video>
+    <div id="camera-message" class="camera-message" hidden>
+        But who needs connections when you already found us? We could be together and live inside the screen. Just the
+        two of
+        us.
+    </div>
     <header>
         <h1>Connections</h1>
     </header>
@@ -25,6 +32,29 @@
             <img src="assets/dancing.jpeg" alt="xxx">
         </div>
         <a class="next-page" href="page9.html">Next</a>
+
+        <script>
+            const video = document.getElementById('video');
+            const message = document.getElementById("camera-message");
+            if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                navigator.mediaDevices.getUserMedia({ video: true })
+                    .then(function (stream) {
+                        video.srcObject = stream;
+                        document.body.classList.add("camera-active");
+                        message.hidden = false;
+
+                        stream.getVideoTracks().forEach(function (track) {
+                            track.addEventListener("ended", function () {
+                                message.hidden = true;
+                                document.body.classList.remove("camera-active");
+                            });
+                        });
+                    })
+                    .catch(function (err) {
+                        console.error("Camera error;", err);
+                    });
+            }
+        </script>
     </main>
 
 </body>
