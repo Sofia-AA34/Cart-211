@@ -1647,29 +1647,21 @@ body.page_9 {
 
 /* Mobile */
 @media (max-width: 600px) {
-    body.home-page h1 {
-        font-size: 32px;
-        line-height: 1.2;
-        padding: 8px;
-        margin: 8px 0 16px;
+
+    /* Homepage */
+    body.homepage h1 {
+        font-size: 30px;
     }
 
-    body.home-page .first-paragraph,
-    body.home-page .second-paragraph {
+    body.homepage .first-paragraph,
+    body.homepage .second-paragraph {
         width: auto;
-        max-width: none;
-        margin: 16px;
         font-size: 16px;
-        line-height: 1.6;
+        text-align: center;
+        max-width: none;
     }
 
-    /* Let the text wrap naturally on a narrow screen. */
-    body.home-page .first-paragraph br,
-    body.home-page .second-paragraph br {
-        display: none;
-    }
-
-    body.home-page .icons-web {
+    body.homepage .icons-web {
         position: static;
         width: auto;
         height: auto;
@@ -1680,23 +1672,336 @@ body.page_9 {
         margin: 24px 16px;
     }
 
-    /* Override the desktop absolute positioning and offsets. */
-    body.home-page .icons-web .icon {
+    body.homepage .icons-web .icon {
         position: static;
     }
 
-    body.home-page .icons-web .icon img {
-        width: 64px;
-        height: 64px;
+    body.homepage .icons-web .icon img {
+        width: 34px;
+        height: 34px;
     }
 
-    body.home-page .image-1 {
+    body.homepage .image-1 {
         width: min(70%, 240px);
         margin: 24px auto;
     }
 
-    body.home-page .image-2 img {
-        width: min(80%, 320px);
-        margin: 24px auto;
+    body.homepage .image-2 img {
+        display: none;
+    }
+
+    body.homepage .modal {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+    }
+
+    /* Page 1 */
+    body.page_1 h1,
+    body.page_1 h2 {
+        font-size: 30px;
+    }
+
+    body.page_1 .first-paragraph,
+    body.page_1 .second-paragraph,
+    body.page_1 .third-paragraph {
+        width: auto;
+        font-size: 20px;
+        text-align: center;
+        max-width: none;
+        padding: 0;
+        margin: 20px;
+    }
+
+    body.page_1 .techniques {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    body.page_1 .techniques .technique img {
+        height: auto;
+        object-fit: contain;
+        margin: 70px auto;
+    }
+
+    /* Page 2 */
+    body.page_2 h1,
+    body.page_2 h2 {
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 70px;
+    }
+
+    body.page_2 .walking .image-stacked {
+        display: none;
+    }
+
+    body.page_2 .walking {
+        display: block;
+        margin-left: 0;
+    }
+
+    body.page_2 .walking .first-paragraph,
+    body.page_2 .playlists .second-paragraph {
+        width: auto;
+        margin: 20px 0;
+        font-size: 20px;
+        text-align: center;
+
+    }
+
+    body.page_2 .playlists {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    body.page_2 .playlists .music {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    body.page_2 .playlists .music img {
+        width: min(55vw, 150px);
+        height: auto;
+    }
+
+    /* Page 3 */
+    body.page_3 h1 {
+        font-size: 30px;
+        text-align: center;
+        margin-left: 20px;
+    }
+
+    body.page_3 main>img {
+        display: none;
+    }
+
+    body.page_3 .first-paragraph {
+        position: static;
+        margin: 70px;
+        font-size: 20px;
+    }
+
+    body.page_3 .slideshow-container {
+        margin-left: 100px;
+        margin-top: 1000px;
+        width: 60%;
+    }
+
+    body.page_3 .Journal-Kinds {
+        position: static;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    body.page_3 .image_1>img {
+        position: static;
+        width: 50%;
+        margin-left: 140px;
+        margin-top: 10px;
+    }
+
+    body.page_3 .chat-section {
+        margin: 0 auto;
+    }
+
+    /* Page 4 */
+    body.page_4 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_4 main {
+        font-size: 10px;
+        text-align: center;
+        margin: 16px;
+    }
+
+    body.page_4 main .first-paragraph {
+        font-size: 20px;
+    }
+
+    body.page_4 .flip-card {
+        width: 100%;
+        margin: 16px auto;
+    }
+
+    body.page_4 .container {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 16px auto;
+        padding: 0;
+        background: transparent;
+    }
+
+    body.page_4 .container::before {
+        display: none;
+    }
+
+    body.page_4 .container .button {
+        display: block;
+        margin-top: -300px;
+    }
+
+    body.page_4 .next-page {
+        margin-top: 150px;
+    }
+
+    body.page_4 .flip-card-back h3 {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    body.page_4 .flip-card-back p {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    body.page_4 .popup {
+        width: 60%;
+        height: auto;
+    }
+
+    /* Page 5 */
+    body.page_5 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_5 .food img {
+        display: none;
+    }
+
+    body.page_5 .first-paragraph {
+        position: static;
+        width: auto;
+        text-align: center;
+        font-size: 18px;
+        margin-top: -50px;
+    }
+
+    body.page_5 .second-paragraph {
+        position: static;
+        width: 90%;
+        max-width: 500px;
+        text-align: center;
+        font-size: 18px;
+        margin-left: 30px;
+    }
+
+    body.page_5 .alert {
+        width: 90%;
+        max-width: 500px;
+        padding: 16px;
+        font-size: 18px;
+    }
+
+    body.page_5 .closebtn {
+        font-size: 20px;
+    }
+
+    /* Page 6 */
+    body.page_6 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_6 main>img {
+        width: 70%;
+        max-width: 500px;
+        height: auto;
+        margin-left: 80px;
+        margin-top: 20px;
+    }
+
+    body.page_6 main>p {
+        position: static;
+        width: 100%;
+        max-width: 600px;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    /* Page 7 */
+    body.page_7 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_7 main .first-paragraph,
+    body.page_7 main .second-paragraph {
+        position: static;
+        width: 100%;
+        max-width: 500px;
+        text-align: center;
+        font-size: 18px;
+        margin-top: 30px;
+    }
+
+    body.page_7 main>img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        margin-left: 10px;
+        margin-top: 10px;
+    }
+
+    body.page_7 .jumpscare-trigger {
+        position: static;
+        display: block;
+        margin-top: 20px;
+        margin-left: 190px;
+    }
+
+    body.page_7 .jumpscare-overlay img {
+        width: 90%;
+        max-width: 400px;
+        margin-top: 250px;
+        margin-left: 90px;
+    }
+
+    body.page_7 .jumpscare-text {
+        width: 90%;
+        max-width: 500px;
+        font-size: 18px;
+        margin-top: -300px;
+    }
+
+    /* Page 8 */
+    body.page_8 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_8 .first img,
+    body.page_8 .second img {
+        display: none;
+    }
+
+    body.page_8 .first p {
+        font-size: 30px;
+    }
+
+    body.page_8 .camera-message {
+        width: 70%;
+        max-width: 400px;
+        margin-top: 100px;
+    }
+
+    /* Page 9 */
+    body.page_9 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    body.page_9 .first p {
+        font-size: 20px;
+        text-align: center;
+        margin-top: -70px;
+        margin-left: 40px;
     }
 }
