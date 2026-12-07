@@ -1646,7 +1646,7 @@ body.page_9 {
 }
 
 /* Mobile */
-@media (max-width: 700px) {
+@media (max-width: 600px) {
 
     /* Homepage */
     body.homepage h1 {
