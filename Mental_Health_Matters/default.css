@@ -1644,3 +1644,59 @@ body.page_9 {
         -webkit-transform: skewX(0deg);
     }
 }
+
+/* Mobile */
+@media (max-width: 600px) {
+    body.home-page h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        padding: 8px;
+        margin: 8px 0 16px;
+    }
+
+    body.home-page .first-paragraph,
+    body.home-page .second-paragraph {
+        width: auto;
+        max-width: none;
+        margin: 16px;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Let the text wrap naturally on a narrow screen. */
+    body.home-page .first-paragraph br,
+    body.home-page .second-paragraph br {
+        display: none;
+    }
+
+    body.home-page .icons-web {
+        position: static;
+        width: auto;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin: 24px 16px;
+    }
+
+    /* Override the desktop absolute positioning and offsets. */
+    body.home-page .icons-web .icon {
+        position: static;
+    }
+
+    body.home-page .icons-web .icon img {
+        width: 64px;
+        height: 64px;
+    }
+
+    body.home-page .image-1 {
+        width: min(70%, 240px);
+        margin: 24px auto;
+    }
+
+    body.home-page .image-2 img {
+        width: min(80%, 320px);
+        margin: 24px auto;
+    }
+}
