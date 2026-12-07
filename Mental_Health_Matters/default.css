@@ -1,4 +1,4 @@
-/*Main page*/
+/* Main page - index.html - Homepage */
 
 body {
     isolation: isolate;
@@ -34,6 +34,7 @@ h1 {
     color: #ffffff;
 }
 
+/* "Mental health challenges..." */
 .first-paragraph {
     max-width: 1700px;
     margin: 10px auto;
@@ -44,6 +45,7 @@ h1 {
     line-height: 2;
 }
 
+/* "If you are going through..." */
 .second-paragraph {
     max-width: 40%;
     margin: 10px auto;
@@ -54,7 +56,7 @@ h1 {
     margin-left: 40px;
 }
 
-/*Images*/
+/* Spiral web of the icons ( 1 - 9 ) */
 .icons-web {
     position: relative;
     width: 100%;
@@ -75,19 +77,9 @@ h1 {
     transition: transform 0.2s;
 }
 
+/* Icons get bigger when hovered over */
 .icon img:hover {
     transform: scale(1.5);
-}
-
-.image-2 img {
-    display: block;
-    width: 40%;
-    height: auto;
-    margin-left: -100px;
-    margin-top: -800px;
-    opacity: 0.3;
-    filter: contrast(10);
-    mask-image: radial-gradient(rgb(32, 32, 45) 30%, transparent 70%);
 }
 
 .icon-1 {
@@ -149,6 +141,18 @@ h1 {
     margin: 0;
 }
 
+.image-2 img {
+    display: block;
+    width: 40%;
+    height: auto;
+    margin-left: -100px;
+    margin-top: -800px;
+    opacity: 0.3;
+    filter: contrast(10);
+    mask-image: radial-gradient(rgb(32, 32, 45) 30%, transparent 70%);
+}
+
+/* Sign Up form */
 .image-1 img,
 .image-1 .signup-open {
     grid-area: 1 / 1;
@@ -170,7 +174,6 @@ h1 {
     box-sizing: border-box;
 }
 
-/* Full-width input fields */
 input[type=text],
 input[type=password] {
     width: 100%;
@@ -181,7 +184,6 @@ input[type=password] {
     background: #f1f1f1;
 }
 
-/* Add a background color when the inputs get focus */
 input[type=text]:focus,
 input[type=password]:focus {
     background-color: #ddd;
@@ -278,14 +280,13 @@ hr {
     cursor: pointer;
 }
 
-/* Clear floats */
 .clearfix::after {
     content: "";
     clear: both;
     display: table;
 }
 
-/*Page_1*/
+/* Page 1: Meditation */
 body.page_1::before {
     background: url("assets/meditation.jpeg");
     background-size: cover;
@@ -370,6 +371,7 @@ body.page_1 {
     object-fit: contain;
 }
 
+/* Registration form */
 .page_1 .checkin-open {
     display: block;
     width: auto;
@@ -430,6 +432,7 @@ body.page_1 {
     padding: 4px 10px;
 }
 
+/* Next page button */
 .page_1 .next-page {
     display: block;
     width: fit-content;
@@ -443,7 +446,7 @@ body.page_1 {
     font-family: 'Sniglet';
 }
 
-/*Page_2*/
+/* Page 2: Walking */
 body.page_2::before {
     background: url("assets/crowd.jpeg");
     background-size: cover;
@@ -472,6 +475,7 @@ body.page_2 {
     color: black;
 }
 
+/* "Stacked images" - front image + its darker shadow */
 .page_2 .walking {
     display: grid;
     grid-template-columns: 1fr 3fr;
@@ -486,6 +490,14 @@ body.page_2 {
     isolation: isolate;
 }
 
+.page_2 .image-stacked .front-image {
+    display: block;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+}
+
 .page_2 .image-stacked .back-image {
     position: absolute;
     top: 25px;
@@ -496,14 +508,6 @@ body.page_2 {
     filter: blur(3px);
     opacity: 0.7;
     z-index: -0;
-}
-
-.page_2 .image-stacked .front-image {
-    display: block;
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    height: auto;
 }
 
 .page_2 .first-paragraph {
@@ -534,6 +538,7 @@ body.page_2 {
     color: #1b0c27;
 }
 
+/* CDs */
 .page_2 .playlists {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -552,6 +557,7 @@ body.page_2 {
     object-fit: cover;
 }
 
+/* Makes the CDs shake when hovered over */
 .page_2 .music img:hover {
     animation: shake 0.5s;
     animation-iteration-count: infinite;
@@ -603,6 +609,7 @@ body.page_2 {
     }
 }
 
+/* Next page button */
 .page_2 .next-page {
     display: block;
     width: fit-content;
@@ -615,7 +622,7 @@ body.page_2 {
     border-radius: 8px;
 }
 
-/*Page_3*/
+/* Page 3: Journaling */
 body.page_3::before {
     background: url("assets/journal.bg.jpeg");
     background-repeat: no-repeat;
@@ -733,26 +740,6 @@ body.page_3 {
     background-color: rgba(0, 0, 0, 0.8);
 }
 
-/* Caption text */
-.page_3 .text {
-    color: #f2f2f2;
-    font-size: 15px;
-    padding: 8px 12px;
-    position: absolute;
-    bottom: 8px;
-    width: 100%;
-    text-align: center;
-}
-
-/* Number text (1 / 5 etc) */
-.page_3 .numbertext {
-    color: #f2f2f2;
-    font-size: 12px;
-    padding: 8px 12px;
-    position: absolute;
-    top: 0;
-}
-
 /* The dots/bulltes/indicators */
 .page_3 .dot {
     cursor: pointer;
@@ -791,20 +778,7 @@ body.page_3 {
     }
 }
 
-.page_3 .next-page {
-    display: block;
-    width: fit-content;
-    margin: 30px auto;
-    padding: 8px 30px;
-    background-color: #312b50;
-    color: rgb(255, 255, 255);
-    font-size: 30px;
-    text-decoration: none;
-    border-radius: 8px;
-    position: relative;
-    top: -800px;
-}
-
+/* Chat button */
 .page_3 .chat-section {
     position: relative;
     width: 280px;
@@ -813,7 +787,7 @@ body.page_3 {
     z-index: 20;
 }
 
-/* Button used to open the chat form - fixed at the bottom of the page */
+/* Button used to open the chat form */
 .page_3 .open-button {
     background-color: #520971;
     color: white;
@@ -851,7 +825,7 @@ body.page_3 {
     text-align: center;
 }
 
-/* Full-width textarea */
+/* textarea */
 .form-container textarea {
     width: 100%;
     padding: 15px;
@@ -886,7 +860,22 @@ body.page_3 {
     opacity: 1;
 }
 
-/*Fourth page*/
+/* Next page button */
+.page_3 .next-page {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 8px 30px;
+    background-color: #312b50;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    position: relative;
+    top: -800px;
+}
+
+/* Page 4: Sleep */
 body.page_4::before {
     background: url("assets/page4.jpeg");
     background-size: cover;
@@ -923,7 +912,7 @@ body.page_4 {
     background-color: #fff;
 }
 
-/* The flip card container - set the width and height to whatever you want. We have added the border property to demonstrate that the flip itself goes out of the box on hover (remove perspective if you don't want the 3D effect */
+/* Flip card container */
 .page_4 .flip-card {
     width: 800px;
     max-width: 100%;
@@ -931,7 +920,6 @@ body.page_4 {
     margin-left: 500px;
     perspective: 1000px;
     border: 4px solid #260233;
-    /* Remove this if you don't want the 3D effect */
 }
 
 .page_4 .flip-card-front img {
@@ -964,7 +952,6 @@ body.page_4 {
     width: 100%;
     height: 100%;
     -webkit-backface-visibility: hidden;
-    /* Safari */
     backface-visibility: hidden;
 }
 
@@ -1009,8 +996,7 @@ body.page_4 {
     line-height: 1.2;
 }
 
-
-/*pop up thing*/
+/* Pop up */
 .container {
     position: fixed;
     isolation: isolate;
@@ -1109,6 +1095,7 @@ body.page_4 {
     box-shadow: 0 10px rgba(0, 0, 0, 0.2);
 }
 
+/* Next page button */
 .page_4 .next-page {
     display: block;
     width: fit-content;
@@ -1121,7 +1108,7 @@ body.page_4 {
     border-radius: 8px;
 }
 
-/*Page_5*/
+/*Page 5: Eating habits */
 body.page_5::before {
     background: url("assets/food.jpeg");
     background-size: cover;
@@ -1142,6 +1129,7 @@ body.page_5 {
     font-size: 70px;
 }
 
+/* Red alert thin */
 .page_5 .alert {
     position: fixed;
     top: 50%;
@@ -1218,6 +1206,7 @@ body.page_5 {
     margin: 0;
 }
 
+/* Next page button */
 .page_5 .next-page {
     display: block;
     width: fit-content;
@@ -1229,10 +1218,9 @@ body.page_5 {
     text-decoration: none;
     border-radius: 8px;
     font-family: 'Sniglet';
-
 }
 
-/*Page_6*/
+/* Page 6: Exercise */
 body.page_6::before {
     background: url("assets/gym.jpeg");
     background-size: cover;
@@ -1248,6 +1236,7 @@ body.page_6 {
     overflow: hidden;
 }
 
+/* Stacked images pop up */
 .stacked-img {
     position: absolute;
     pointer-events: none;
@@ -1284,6 +1273,7 @@ body.page_6 {
     top: 350px;
 }
 
+/* Nect page button */
 .page_6 .next-page {
     display: block;
     width: fit-content;
@@ -1297,7 +1287,7 @@ body.page_6 {
     font-family: 'Sniglet';
 }
 
-/*Page_7*/
+/*Page 7: Routine */
 body.page_7::before {
     background: url("assets/routine.jpeg");
     width: 100%;
@@ -1358,6 +1348,7 @@ body.page_7 {
     line-height: 2;
 }
 
+/* Click me button - jumpscare */
 .page_7 .jumpscare-trigger {
     position: absolute;
     top: 50%;
@@ -1424,6 +1415,7 @@ body.page_7 {
     font-size: 20px;
 }
 
+/* Next page button */
 .page_7 .next-page {
     display: block;
     width: fit-content;
@@ -1437,7 +1429,7 @@ body.page_7 {
     font-family: 'Sniglet';
 }
 
-/*Page_8*/
+/*Page 8: Connections */
 body.page_8::before {
     background: url("assets/connections.jpeg");
     background-size: 100% 100%;
@@ -1498,6 +1490,7 @@ body.page_8 {
     opacity: 0.5;
 }
 
+/* Access user camera */
 #video {
     filter: invert(1);
     position: fixed;
@@ -1530,6 +1523,7 @@ body.page_8 {
     font-size: 30px;
 }
 
+/* Next page button */
 .page_8 .next-page {
     display: block;
     width: fit-content;
@@ -1548,7 +1542,7 @@ body.page_8 {
     transform: translateX(-50%);
 }
 
-/*Page_9*/
+/*Page 9: Therapy */
 body.page_9::before {
     background: url("assets/mirrors.jpeg");
     background-size: cover;
@@ -1567,11 +1561,11 @@ body.page_9 {
 .page_9 h1 {
     text-align: center;
     font-size: 75px;
-    font-family: 'Grechen Fuemen'
+    font-family: 'Grechen Fuemen';
+    position: relative;
 }
 
 .page_9 .first p {
-    color: #fdfcff;
     font-size: 45px;
     position: absolute;
     text-align: center;
@@ -1581,4 +1575,72 @@ body.page_9 {
     z-index: 1;
     width: 60%;
     top: 300px;
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.7;
+}
+
+/* Glitch hover effect */
+.page_9 h1:hover {
+    -webkit-animation: wiggle 0.2s 2;
+    /*transition:all ease-out 0.1s;*/
+    text-shadow: 30px 13px rgba(246, 0, 153, 0.8),
+        -38px -4px rgba(15, 210, 255, 0.8),
+        -2px -4px rgba(255, 210, 0, 1);
+}
+
+.page_9 .glitch-line {
+    display: inline-block;
+}
+
+.page_9 .first p:hover .glitch-line {
+    -webkit-animation: wiggle 0.2s 2;
+    text-shadow: 30px 13px rgba(246, 0, 153, 0.8),
+        -38px -4px rgba(15, 210, 255, 0.8),
+        -2px -4px rgba(255, 210, 0, 1);
+}
+
+@-webkit-keyframes wiggle {
+    0% {
+        -webkit-transform: skewX(24deg);
+    }
+
+    10% {
+        -webkit-transform: skewX(-8deg);
+    }
+
+    20% {
+        -webkit-transform: skewX(55deg);
+    }
+
+    30% {
+        -webkit-transform: skewX(-90deg);
+    }
+
+    40% {
+        -webkit-transform: skewX(29deg);
+    }
+
+    50% {
+        -webkit-transform: skewX(-90deg);
+    }
+
+    60% {
+        -webkit-transform: skewX(3deg);
+    }
+
+    70% {
+        -webkit-transform: skewX(-2deg);
+    }
+
+    80% {
+        -webkit-transform: skewX(1deg);
+    }
+
+    90% {
+        -webkit-transform: skewX(10deg);
+    }
+
+    100% {
+        -webkit-transform: skewX(0deg);
+    }
 }
